@@ -1,0 +1,37 @@
+/* ----------------------------
+   FIX TAB ALIGNMENT
+-----------------------------*/
+
+.tab-container {
+  display: flex;
+  flex-direction: row;
+  overflow-x: auto;
+  white-space: nowrap;
+  gap: 12px;
+  padding: 12px;
+  background-color: #fff;
+}
+
+.tab-container::-webkit-scrollbar {
+  display: none; /* hide scrollbar on mobile */
+}
+
+.each-tab-item {
+  list-style: none;
+}
+
+.tab-category-button {
+  border: 1px solid #ccc;
+  background-color: #eee;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.active-tab-item .tab-category-button {
+  background-color: #fff;
+  border: 2px solid black;
+  font-weight: 600;
+}
